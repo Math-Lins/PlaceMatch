@@ -132,7 +132,7 @@ Depois do cadastro, o sistema pede o perfil, em etapas. A barra no topo mostra *
 
 - **Você fuma?** e **Aceita pets?** (Sim/Não).
 - **Com que frequência recebe visitas?**: Raramente, Às vezes ou Frequentemente.
-- **Qual é o seu perfil de horário?**: Madrugador(a), Noturno(a) ou Flexível.
+- **Qual é o seu perfil de horário?**: Matutino(a), Noturno(a) ou Flexível.
 
 ### Etapa 4 — Seus hábitos
 
